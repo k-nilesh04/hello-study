@@ -13,7 +13,7 @@ const Footer = () => {
         <div>
           <div className="flex items-center gap-3 mb-5">
             <div >
-              <img src="./public/logo1.png" alt="Hello Study Logo" className="h-20 w-20" />
+              <img src="./logo1.png" alt="Hello Study Logo" className="h-20 w-20" />
             </div>
 
             <div>

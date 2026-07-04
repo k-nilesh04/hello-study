@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { Menu, X } from "lucide-react";
-import "../../assets/hello.png"; 
+import logo from "../../assets/hello.png"; 
 
 
 
@@ -23,7 +23,7 @@ const Header = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2">
             <div >
-              <img src="./src/assets/hello.png" alt="Hello Study Logo" className="h-30 w-30 mt-4" />
+              <img src={logo} alt="Hello Study Logo" className="h-30 w-30 mt-4" />
             </div>
 
             <div>
